@@ -10,7 +10,7 @@ La idea es repartir el trabajo: **el servidor piensa y la PSP disfruta**.
 |---|---|---|
 | Lenguaje | C, sin motor gráfico ajeno | Python |
 | Qué hace | Dibuja, suena, escucha y firma las órdenes | Consulta las máquinas, guarda el historial, traduce las cámaras y procesa la voz |
-| Tamaño | Unos 800 KB, con letras, iconos y pantallas | Un servicio ligero, siempre encendido |
+| Tamaño | Unos 900 KB, con letras, iconos y pantallas | Un servicio ligero, siempre encendido |
 
 ## De dónde salen los datos
 
@@ -18,10 +18,29 @@ La idea es repartir el trabajo: **el servidor piensa y la PSP disfruta**.
 
 - Los servidores Proxmox se leen por SSH, con una pequeña sonda que vive en memoria. No se instala nada en ellos.
 - El NAS se lee por SNMP, en modo de solo lectura.
+- Los ordenadores con Windows los envía **Akantor PC**, un programa propio para AMD64 y ARM64.
 - La red se explora para saber qué equipos hay conectados.
 - Los servicios y Plex se consultan directamente.
 
 El historial se guarda **aunque la PSP esté apagada**: por minuto durante ocho días y por hora durante dos años.
+
+## Los ordenadores
+
+Akantor PC arranca con Windows, se empareja con el servidor y manda sus datos cada pocos segundos. **Solo envía:** no abre puertos ni acepta órdenes. Cuando el equipo se apaga, deja de verse en la consola.
+
+## La luz
+
+Cada diez segundos el servidor suma lo que gasta cada equipo y lo guarda por horas y por días.
+
+| Equipo | De dónde sale el dato |
+|---|---|
+| Ordenador | Vatios del procesador y la gráfica, más una estimación de placa y fuente |
+| Portátil sin enchufar | Lo que sale de la batería |
+| Chip que no dice sus vatios | Estimado por modelo y uso, marcado con ~ |
+| NAS | Estimado, marcado con ~ |
+| Máquina virtual | No suma: ya va en su servidor |
+
+Para tener el dato exacto haría falta un enchufe medidor.
 
 ## Las cámaras
 

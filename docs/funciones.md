@@ -2,7 +2,7 @@
 
 [← Volver al inicio](../README.md)
 
-La app tiene 26 secciones. Con **Start** se abre el menú, con **L y R** se pasa de una a otra y con **triángulo** se habla con AkantorIA desde donde estés.
+La app tiene 27 secciones. Con **Start** se abre el menú, con **L y R** se pasa de una a otra y con **triángulo** se habla con AkantorIA desde donde estés.
 
 <div align="center"><img src="../assets/capturas/menu.png" width="640" alt="El menú de AkantorPSP"></div>
 
@@ -30,7 +30,33 @@ La app tiene 26 secciones. Con **Start** se abre el menú, con **L y R** se pasa
 | <img src="../assets/capturas/servicios.png" width="400"> | **Servicios.** Qué responde y qué no. |
 | <img src="../assets/capturas/discos.png" width="400"> | **Discos.** Cuánto queda libre. |
 | <img src="../assets/capturas/copias.png" width="400"> | **Copias.** La que está en marcha, las últimas y cuándo se llenará el disco. |
-| <img src="../assets/capturas/energia.png" width="400"> | **Luz.** Lo que gastan los servidores, en vatios y en euros. |
+
+## Mis PC
+
+Los ordenadores con Windows y Akantor PC aparecen al encenderse y desaparecen al apagarse.
+
+| | |
+|---|---|
+| <img src="../assets/capturas/pcs.png" width="400"> | **Todos los PC.** Cada uno es un chip en 3D con una columna por núcleo. Se pasa de uno a otro con las flechas. |
+| <img src="../assets/capturas/pc_procesador.png" width="400"> | **Procesador.** Uso de cada núcleo, velocidad, temperatura y vatios. |
+| <img src="../assets/capturas/pc_grafica.png" width="400"> | **Gráfica.** Uso, memoria de vídeo, grados, vatios y ventilador. |
+| <img src="../assets/capturas/pc_programas.png" width="400"> | **Programas.** Los que más procesador o más memoria usan. |
+| <img src="../assets/capturas/pc_seguridad.png" width="400"> | **Seguridad.** Una nota del 0 al 100 con lo que falta por mejorar. |
+
+Hay más páginas: memoria, red, discos y ficha del equipo.
+
+## Luz
+
+| | |
+|---|---|
+| <img src="../assets/capturas/energia.png" width="400"> | **Ahora.** Los euros de hoy, subiendo en directo, y los vatios de cada equipo. |
+| <img src="../assets/capturas/luz_ranking.png" width="400"> | **Quién gasta más.** Hoy, 7 días o 30 días, en euros y en porcentaje. |
+| <img src="../assets/capturas/luz_horas.png" width="400"> | **Hora a hora.** Las últimas 24 horas, con un color por equipo. |
+| <img src="../assets/capturas/luz_dias.png" width="400"> | **Día a día.** Los últimos 14 días. |
+| <img src="../assets/capturas/luz_cuenta.png" width="400"> | **Quién cuenta.** Se elige qué equipos entran en la suma. Su gasto se guarda igual. |
+| <img src="../assets/capturas/luz_pregunta.png" width="400"> | **Los nuevos se preguntan.** Cuando aparece un PC, la consola quiere saber si lo cuenta. |
+
+Lo que marcan los chips es medido. La placa, la fuente y lo que lleva **~** son estimaciones. Una máquina virtual no suma aparte, porque su luz ya va en el servidor donde vive.
 
 ## La casa y la red
 
@@ -50,6 +76,7 @@ La app tiene 26 secciones. Con **Start** se abre el menú, con **L y R** se pasa
 | | |
 |---|---|
 | <img src="../assets/capturas/mando.png" width="400"> | **Mando.** Encender equipos, arrancar o apagar máquinas virtuales y reiniciar servicios. Hay que mantener pulsada la X. |
+| <img src="../assets/capturas/nombre.png" width="400"> | **Cambiar nombres.** Con cuadrado, los ordenadores, las máquinas y los equipos de la red se llaman como quieras. |
 
 ## Ocio
 

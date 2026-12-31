@@ -6,15 +6,19 @@ Sin fechas: esto lo hago por gusto.
 
 ## Hecho
 
-- ✅ App nativa con 26 secciones, en uso en una PSP-3004.
+- ✅ App nativa con 27 secciones, en uso en una PSP-3004.
 - ✅ Monitor para dejarla en la mesa y 14 temas.
 - ✅ Actualización por WiFi.
 - ✅ AkantorIA, con micrófono y voz.
 - ✅ Historial continuo de servidores y NAS.
+- ✅ Mis PC: ordenadores con Windows, en AMD64 y ARM64.
+- ✅ Cambiar los nombres desde la consola.
 - ✅ Conexión por WPA2, sin bajar la seguridad de la casa.
 
 ## En pruebas
 
+- 🧪 Consumo de luz de todos los equipos, con ranking y gráficas.
+- 🧪 «Llévame a…»: AkantorIA abre cualquier pantalla.
 - 🧪 Cámaras en directo con sonido.
 - 🧪 Órdenes sobre servidores, máquinas virtuales y servicios.
 

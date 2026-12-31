@@ -45,9 +45,23 @@ sequenceDiagram
 | Ausencias | «¿Qué ha pasado mientras no estaba?» |
 | Plex | «¿Qué series nuevas hay?» |
 | Cámaras | «Enséñame la entrada» |
+| Ordenadores | «¿Qué programa usa más memoria en Estudio?» |
+| Luz | «¿Qué es lo que más gasta y por qué?» |
+| Ir a un sitio | «Llévame donde se cambian los nombres» |
+| Lo que tienes delante | «¿Y esto por qué está así?» |
 | Órdenes | «Reinicia la web» |
 | La mañana | «Buenos días» |
 | Cualquier otra cosa | Lo que se te ocurra: para eso está Claude |
+
+## Te lleva a donde le digas
+
+| Le pides cambiar un nombre… | …y te deja allí, con el nombre ya escrito |
+|---|---|
+| <img src="../assets/capturas/ia_llevame.png" width="400"> | <img src="../assets/capturas/nombre.png" width="400"> |
+
+Se le puede hablar desde cualquier pantalla, también desde el menú, el juego o una cámara en directo. Solo con el teclado abierto hay que cerrarlo antes. Las peticiones claras se resuelven con reglas fijas, sin gastar IA.
+
+Ir a una pantalla no cambia nada: guardar el nombre o dar una orden sigue siendo cosa mía.
 
 ## Lo que nunca hace
 

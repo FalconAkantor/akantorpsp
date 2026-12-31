@@ -19,6 +19,13 @@ Una consola que puede apagar servidores tiene que tomárselo en serio, aunque se
 - El vídeo solo se entrega a la consola emparejada.
 - Si una contraseña es incorrecta, no se insiste, para no bloquear la cámara.
 
+## Los ordenadores
+
+- Akantor PC **solo manda datos** y va firmado con una clave propia de cada equipo.
+- No recibe órdenes: desde la consola no se puede tocar nada de esos ordenadores.
+- El detalle (programas, puertos y seguridad) solo se entrega a la consola emparejada.
+- Las direcciones a las que se conecta cada programa no se envían a la IA.
+
 ## La voz
 
 - El audio se convierte en texto dentro de mi servidor.
