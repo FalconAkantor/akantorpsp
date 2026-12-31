@@ -2,7 +2,7 @@
 
 [← Volver al inicio](../README.md)
 
-La app tiene 27 secciones. Con **Start** se abre el menú, con **L y R** se pasa de una a otra y con **triángulo** se habla con AkantorIA desde donde estés.
+La app tiene 28 secciones. Con **Start** se abre el menú, con **L y R** se pasa de una a otra y con **triángulo** se habla con AkantorIA desde donde estés.
 
 <div align="center"><img src="../assets/capturas/menu.png" width="640" alt="El menú de AkantorPSP"></div>
 
@@ -44,6 +44,19 @@ Los ordenadores con Windows y Akantor PC aparecen al encenderse y desaparecen al
 | <img src="../assets/capturas/pc_seguridad.png" width="400"> | **Seguridad.** Una nota del 0 al 100 con lo que falta por mejorar. |
 
 Hay más páginas: memoria, red, discos y ficha del equipo.
+
+## Discord
+
+Mi servidor de Discord, de solo lectura. Los canales nuevos, borrados o renombrados cambian solos en la consola.
+
+| | |
+|---|---|
+| <img src="../assets/capturas/discord.png" width="400"> | **Lo último.** Los canales e hilos con movimiento más reciente. El globo rojo cuenta lo que está sin leer. |
+| <img src="../assets/capturas/discord_estados.png" width="400"> | **Las categorías.** Se cambia con izquierda y derecha. Los canales de voz que uso como marcadores salen como tarjetas. |
+| <img src="../assets/capturas/discord_panel.png" width="400"> | **Los mensajes.** Con sus colores, columnas, barras y emojis. Hasta cien por canal, con el más nuevo arriba. |
+| <img src="../assets/capturas/discord_grafica.png" width="400"> | **Las imágenes.** Con X, a pantalla completa. |
+
+También se ven los foros con sus hilos. Los botones de los mensajes aparecen, pero no se pueden pulsar.
 
 ## Luz
 

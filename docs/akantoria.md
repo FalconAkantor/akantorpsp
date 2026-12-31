@@ -48,6 +48,7 @@ sequenceDiagram
 | Ordenadores | «¿Qué programa usa más memoria en Estudio?» |
 | Luz | «¿Qué es lo que más gasta y por qué?» |
 | Ir a un sitio | «Llévame donde se cambian los nombres» |
+| Ir a un canal de Discord | «Llévame a las alertas del Proxmox» |
 | Lo que tienes delante | «¿Y esto por qué está así?» |
 | Órdenes | «Reinicia la web» |
 | La mañana | «Buenos días» |

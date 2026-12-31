@@ -26,6 +26,13 @@ Una consola que puede apagar servidores tiene que tomárselo en serio, aunque se
 - El detalle (programas, puertos y seguridad) solo se entrega a la consola emparejada.
 - Las direcciones a las que se conecta cada programa no se envían a la IA.
 
+## Discord
+
+- El servidor **solo lee**: no escribe, no reacciona y no pulsa botones.
+- Los mensajes se entregan solo a la consola emparejada, con una firma que vale una vez.
+- La clave del bot no sale del servidor.
+- El contenido de los mensajes no se envía a la IA.
+
 ## La voz
 
 - El audio se convierte en texto dentro de mi servidor.
@@ -34,8 +41,8 @@ Una consola que puede apagar servidores tiene que tomárselo en serio, aunque se
 
 ## Los límites, sin adornos
 
-- **Los datos de las pantallas y el vídeo no van cifrados** entre la PSP y el servidor. Los protege la propia WiFi, y por eso importa tanto usar [WPA2](wifi-wpa2.md).
-- Dentro de la red de casa, otro equipo podría leer los datos generales. **Las órdenes y las cámaras, no:** esas exigen la consola emparejada.
+- **Los datos de las pantallas, los mensajes de Discord y el vídeo no van cifrados** entre la PSP y el servidor. Los protege la propia WiFi, y por eso importa tanto usar [WPA2](wifi-wpa2.md).
+- Dentro de la red de casa, otro equipo podría leer los datos generales. **Las órdenes, las cámaras y Discord, no:** exigen la consola emparejada.
 - Solo puede haber una consola emparejada a la vez.
 - Es un proyecto personal. No ha pasado ninguna auditoría externa.
 

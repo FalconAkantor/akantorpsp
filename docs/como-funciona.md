@@ -19,6 +19,7 @@ La idea es repartir el trabajo: **el servidor piensa y la PSP disfruta**.
 - Los servidores Proxmox se leen por SSH, con una pequeña sonda que vive en memoria. No se instala nada en ellos.
 - El NAS se lee por SNMP, en modo de solo lectura.
 - Los ordenadores con Windows los envía **Akantor PC**, un programa propio para AMD64 y ARM64.
+- Discord lo escucha un programa aparte, con mi propio bot y solo para leer.
 - La red se explora para saber qué equipos hay conectados.
 - Los servicios y Plex se consultan directamente.
 
@@ -27,6 +28,15 @@ El historial se guarda **aunque la PSP esté apagada**: por minuto durante ocho 
 ## Los ordenadores
 
 Akantor PC arranca con Windows, se empareja con el servidor y manda sus datos cada pocos segundos. **Solo envía:** no abre puertos ni acepta órdenes. Cuando el equipo se apaga, deja de verse en la consola.
+
+## Discord
+
+Una PSP no puede conectarse a Discord ni dibujar sus emojis. Lo hace el servidor: está siempre escuchando, así que se entera al momento de un mensaje o un canal nuevo.
+
+- Cada mensaje viaja ya troceado en títulos, columnas, barras e imágenes, listo para dibujar.
+- Los emojis van juntos en una sola lámina en color.
+- Las imágenes se encogen a la pantalla de la consola.
+- Si no ha cambiado nada, la respuesta es de un solo carácter, para no gastar WiFi.
 
 ## La luz
 
