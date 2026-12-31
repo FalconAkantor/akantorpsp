@@ -13,12 +13,12 @@ Sin fechas: esto lo hago por gusto.
 - ✅ Historial continuo de servidores y NAS.
 - ✅ Mis PC: ordenadores con Windows, en AMD64 y ARM64.
 - ✅ Cambiar los nombres desde la consola.
+- ✅ Consumo de luz de todos los equipos, con ranking y gráficas.
+- ✅ «Llévame a…»: AkantorIA abre cualquier pantalla.
 - ✅ Conexión por WPA2, sin bajar la seguridad de la casa.
 
 ## En pruebas
 
-- 🧪 Consumo de luz de todos los equipos, con ranking y gráficas.
-- 🧪 «Llévame a…»: AkantorIA abre cualquier pantalla.
 - 🧪 Cámaras en directo con sonido.
 - 🧪 Órdenes sobre servidores, máquinas virtuales y servicios.
 
