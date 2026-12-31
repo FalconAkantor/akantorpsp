@@ -25,9 +25,9 @@
 
 <div align="center">
 
-| 🖥️ | 💻 | ⚡ | 🎙️ | 📹 | 🏙️ | 🎛️ |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Homelab**<br><sub>servidores, discos y red en directo</sub> | **Mis PC**<br><sub>Windows por dentro, AMD64 y ARM64</sub> | **Luz**<br><sub>qué gasta más y cuánto cuesta</sub> | **AkantorIA**<br><sub>le hablas y te contesta con voz</sub> | **Cámaras**<br><sub>las de casa, con imagen y sonido</sub> | **Ciudad 3D**<br><sub>tus máquinas son edificios</sub> | **Mando**<br><sub>enciende, apaga y reinicia</sub> |
+| 🖥️ | 💻 | 💬 | ⚡ | 🎙️ | 📹 | 🏙️ | 🎛️ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Homelab**<br><sub>servidores, discos y red en directo</sub> | **Mis PC**<br><sub>Windows por dentro, AMD64 y ARM64</sub> | **Discord**<br><sub>mi servidor entero, en directo</sub> | **Luz**<br><sub>qué gasta más y cuánto cuesta</sub> | **AkantorIA**<br><sub>le hablas y te contesta con voz</sub> | **Cámaras**<br><sub>las de casa, con imagen y sonido</sub> | **Ciudad 3D**<br><sub>tus máquinas son edificios</sub> | **Mando**<br><sub>enciende, apaga y reinicia</sub> |
 
 </div>
 
@@ -44,6 +44,7 @@ La saco del cajón, la enciendo y tengo la casa en la mano:
 - el NAS, los discos y las copias de seguridad;
 - quién está conectado a la red;
 - cómo van mis ordenadores, por dentro;
+- todo mi servidor de Discord, actualizado en directo;
 - cuánta luz gasta cada equipo y cuál gasta más;
 - qué se está viendo en Plex;
 - y un asistente al que le hablo y me contesta.
@@ -96,6 +97,19 @@ Cada ordenador encendido es un chip en 3D con una columna viva por núcleo. Al e
 > [!NOTE]
 > En cada Windows corre **Akantor PC**, un programa propio que solo lee y manda datos: no recibe órdenes. Lo hay para **AMD64** y para **ARM64**. Al apagar el ordenador, desaparece de la PSP.
 
+### Mi Discord, entero y en directo
+
+Mi servidor de Discord es el tablón de la casa: ahí escriben mis bots los avisos, los paneles y las gráficas. Ahora está dentro de la PSP. Si creo un canal nuevo, aparece solo en la consola.
+
+| Lo último, con lo que está sin leer | Los estados de cada categoría, como tarjetas |
+|---|---|
+| <img src="assets/capturas/discord.png" width="400"> | <img src="assets/capturas/discord_estados.png" width="400"> |
+| **Los mensajes,** con sus colores, columnas y emojis | **Las imágenes,** a pantalla completa con X |
+| <img src="assets/capturas/discord_panel.png" width="400"> | <img src="assets/capturas/discord_grafica.png" width="400"> |
+
+> [!NOTE]
+> **Solo lee.** Desde la PSP no se escribe ni se toca nada en Discord, y el contenido de los mensajes no se envía a la IA.
+
 ### Qué es lo que más gasta
 
 El servidor anota el consumo de cada equipo a todas horas, también con la consola apagada. Yo elijo cuáles cuentan en la suma.
@@ -140,7 +154,7 @@ No son fondos de pantalla: se dibujan en directo y se aceleran cuando la red de 
 
 <sub>Las capturas salen de la app de verdad, ejecutada en un emulador (PPSSPP) al doble de resolución y con **una casa inventada**: los nombres, los datos, las cámaras y los carteles de películas no son reales. En la consola se ve a 480×272.</sub>
 
-Hay 27 secciones. Están todas, con su captura, en **[docs/funciones.md](docs/funciones.md)**.
+Hay 28 secciones. Están todas, con su captura, en **[docs/funciones.md](docs/funciones.md)**.
 
 ---
 
@@ -176,6 +190,7 @@ Cómo funciona de principio a fin: **[docs/akantoria.md](docs/akantoria.md)**.
 - NAS: volumen, discos, temperatura y salud.
 - Ordenadores con Windows: procesador, gráfica, memoria, red, programas y seguridad.
 - Consumo de cada equipo, en vatios y en euros.
+- El servidor de Discord: canales, foros, hilos, estados, mensajes e imágenes.
 - Servicios, discos, copias de seguridad y VPN.
 - Guarda un historial continuo, también con la consola apagada.
 - Si algo se cae, pantalla roja y sirena.
@@ -238,6 +253,7 @@ flowchart LR
   W["Mis PC<br>Akantor PC"] -->|"solo envía datos"| S
   S --> C["Cámaras RTSP"]
   S --> R["Servicios y red"]
+  D["Discord"] -->|"solo lectura"| S
   S <--> V["Voz de AkantorIA<br>en el propio servidor"]
 ```
 
@@ -251,6 +267,7 @@ El servidor de casa hace el trabajo pesado y le da a la consola los datos ya mas
 | Actualizar sin cable | La app se descarga la versión nueva, **comprueba que ha llegado entera** y se sustituye |
 | Órdenes seguras en una consola antigua | Firma **HMAC-SHA256** y un código distinto para cada orden |
 | Poca memoria | Toda la app ocupa **unos 900 KB** |
+| La PSP no entiende Discord ni sus emojis | El servidor escucha con mi bot y le manda cada mensaje ya preparado, con **una lámina de emojis en color** |
 | Saber qué gasta cada equipo sin un medidor en cada enchufe | Se suman las medidas de los chips y se estima el resto, **marcado con ~** |
 
 La explicación completa está en **[docs/como-funciona.md](docs/como-funciona.md)**.
@@ -282,6 +299,7 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 | Nombres a tu gusto desde la consola | ✅ En uso |
 | Luz de todos los equipos, con ranking y gráficas | ✅ En uso |
 | «Llévame a…»: AkantorIA abre cualquier pantalla | ✅ En uso |
+| Discord entero, en directo | ✅ En uso |
 | Cámaras en directo | ✅ En uso |
 | Órdenes sobre servidores y servicios | ✅ En uso |
 | Mando de domótica (IoT) | 🧭 Planeado |
@@ -297,6 +315,7 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 - **La voz se procesa en mi servidor.** Si la pregunta necesita a Claude, viajan el texto y un resumen de los datos necesarios, nunca el audio.
 - **Akantor PC solo habla con mi servidor.** No acepta órdenes, y el detalle de un ordenador solo lo ve la consola emparejada.
 - **Las cámaras solo se ven desde la consola emparejada.** Sus contraseñas viajan cifradas y no vuelven a salir del servidor.
+- **Discord solo se lee.** Los mensajes se entregan solo a la consola emparejada, y la clave del bot no sale del servidor.
 - **Este repositorio no enseña mi casa.** Ni las capturas ni los textos llevan direcciones, claves o imágenes reales.
 
 Más detalle, con sus límites, en **[docs/seguridad-y-privacidad.md](docs/seguridad-y-privacidad.md)**.
