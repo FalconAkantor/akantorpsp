@@ -280,7 +280,8 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 | AkantorIA, la asistente de voz | ✅ En uso |
 | Mis PC, con Akantor PC en Windows | ✅ En uso |
 | Nombres a tu gusto desde la consola | ✅ En uso |
-| Luz de todos los equipos y «llévame a…» | 🧪 Recién instalado, en pruebas |
+| Luz de todos los equipos, con ranking y gráficas | ✅ En uso |
+| «Llévame a…»: AkantorIA abre cualquier pantalla | ✅ En uso |
 | Cámaras en directo | 🧪 Hechas, en pruebas |
 | Órdenes sobre servidores y servicios | 🧪 Hechas, en pruebas |
 | Mando de domótica (IoT) | 🧭 Planeado |
