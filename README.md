@@ -282,12 +282,12 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 | Nombres a tu gusto desde la consola | ✅ En uso |
 | Luz de todos los equipos, con ranking y gráficas | ✅ En uso |
 | «Llévame a…»: AkantorIA abre cualquier pantalla | ✅ En uso |
-| Cámaras en directo | 🧪 Hechas, en pruebas |
-| Órdenes sobre servidores y servicios | 🧪 Hechas, en pruebas |
+| Cámaras en directo | ✅ En uso |
+| Órdenes sobre servidores y servicios | ✅ En uso |
 | Mando de domótica (IoT) | 🧭 Planeado |
 | Código fuente público | ❓ Sin decidir |
 
-**Leyenda:** ✅ hecho y en uso · 🧪 hecho, en pruebas · 🧭 planeado · ❓ por decidir
+**Leyenda:** ✅ hecho y en uso · 🧭 planeado · ❓ por decidir
 
 ---
 
