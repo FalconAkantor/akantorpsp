@@ -25,9 +25,9 @@
 
 <div align="center">
 
-| 🖥️ | 🎙️ | 📹 | 🏙️ | 🎛️ | 🔋 |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Homelab**<br><sub>servidores, discos y red en directo</sub> | **AkantorIA**<br><sub>le hablas y te contesta con voz</sub> | **Cámaras**<br><sub>las de casa, con imagen y sonido</sub> | **Ciudad 3D**<br><sub>tus máquinas son edificios</sub> | **Mando**<br><sub>enciende, apaga y reinicia</sub> | **Sin cables**<br><sub>se actualiza sola por WiFi</sub> |
+| 🖥️ | 💻 | ⚡ | 🎙️ | 📹 | 🏙️ | 🎛️ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Homelab**<br><sub>servidores, discos y red en directo</sub> | **Mis PC**<br><sub>Windows por dentro, AMD64 y ARM64</sub> | **Luz**<br><sub>qué gasta más y cuánto cuesta</sub> | **AkantorIA**<br><sub>le hablas y te contesta con voz</sub> | **Cámaras**<br><sub>las de casa, con imagen y sonido</sub> | **Ciudad 3D**<br><sub>tus máquinas son edificios</sub> | **Mando**<br><sub>enciende, apaga y reinicia</sub> |
 
 </div>
 
@@ -43,7 +43,8 @@ La saco del cajón, la enciendo y tengo la casa en la mano:
 - las cámaras, con imagen y sonido;
 - el NAS, los discos y las copias de seguridad;
 - quién está conectado a la red;
-- cuánta luz gastan los equipos;
+- cómo van mis ordenadores, por dentro;
+- cuánta luz gasta cada equipo y cuál gasta más;
 - qué se está viendo en Plex;
 - y un asistente al que le hablo y me contesta.
 
@@ -79,8 +80,33 @@ La saco del cajón, la enciendo y tengo la casa en la mano:
 | <img src="assets/capturas/inicio.png" width="400"> | <img src="assets/capturas/proxmox.png" width="400"> |
 | **Dentro de un servidor:** máquinas virtuales, discos y gráficas | **El NAS,** disco a disco |
 | <img src="assets/capturas/nodo.png" width="400"> | <img src="assets/capturas/nas.png" width="400"> |
-| **Historial:** 24 horas, 7 días y 30 días | **La luz que gastan los servidores** |
-| <img src="assets/capturas/historial.png" width="400"> | <img src="assets/capturas/energia.png" width="400"> |
+| **Historial:** 24 horas, 7 días y 30 días | **Copias de seguridad:** la que está en marcha y las últimas |
+| <img src="assets/capturas/historial.png" width="400"> | <img src="assets/capturas/copias.png" width="400"> |
+
+### Mis PC, por dentro
+
+Cada ordenador encendido es un chip en 3D con una columna viva por núcleo. Al entrar hay páginas de procesador, gráfica, memoria, red, programas y seguridad.
+
+| Todos los ordenadores de la casa | Los núcleos, uno a uno |
+|---|---|
+| <img src="assets/capturas/pcs.png" width="400"> | <img src="assets/capturas/pc_procesador.png" width="400"> |
+| **La gráfica,** con sus vatios y su memoria | **Qué programas trabajan más** |
+| <img src="assets/capturas/pc_grafica.png" width="400"> | <img src="assets/capturas/pc_programas.png" width="400"> |
+
+> [!NOTE]
+> En cada Windows corre **Akantor PC**, un programa propio que solo lee y manda datos: no recibe órdenes. Lo hay para **AMD64** y para **ARM64**. Al apagar el ordenador, desaparece de la PSP.
+
+### Qué es lo que más gasta
+
+El servidor anota el consumo de cada equipo a todas horas, también con la consola apagada. Yo elijo cuáles cuentan en la suma.
+
+| Lo que se gasta hoy, en directo | El ranking: hoy, 7 días y 30 días |
+|---|---|
+| <img src="assets/capturas/energia.png" width="400"> | <img src="assets/capturas/luz_ranking.png" width="400"> |
+| **Hora a hora,** con un color por equipo | **Quién cuenta** lo decido yo |
+| <img src="assets/capturas/luz_horas.png" width="400"> | <img src="assets/capturas/luz_cuenta.png" width="400"> |
+
+<sub>No es un medidor de enchufe: parte de lo que miden los propios chips y lleva una estimación de la placa y la fuente. Las cifras con ~ son estimadas.</sub>
 
 ### Siempre a la vista: el Monitor
 
@@ -114,7 +140,7 @@ No son fondos de pantalla: se dibujan en directo y se aceleran cuando la red de 
 
 <sub>Las capturas salen de la app de verdad, ejecutada en un emulador (PPSSPP) al doble de resolución y con **una casa inventada**: los nombres, los datos, las cámaras y los carteles de películas no son reales. En la consola se ve a 480×272.</sub>
 
-Hay 26 secciones. Están todas, con su captura, en **[docs/funciones.md](docs/funciones.md)**.
+Hay 27 secciones. Están todas, con su captura, en **[docs/funciones.md](docs/funciones.md)**.
 
 ---
 
@@ -125,15 +151,19 @@ La PSP-3004 lleva micrófono, y casi nadie lo aprovechó. Aquí mantienes pulsad
 | Le preguntas y te responde | Le pides algo y tú decides |
 |---|---|
 | <img src="assets/capturas/ia0.png" width="400"> | <img src="assets/capturas/ia1.png" width="400"> |
+| **Le pides un sitio y te lleva** | **Le preguntas el porqué** |
+| <img src="assets/capturas/ia_llevame.png" width="400"> | <img src="assets/capturas/ia_luz.png" width="400"> |
 
 1. **Entiende y habla sin salir de casa.** Pasar tu voz a texto y crear la suya se hace en mi servidor. El audio no va a ninguna nube.
 2. **Lo habitual lo contesta sola.** Temperaturas, copias, discos o qué hay en Plex, sin usar ninguna IA externa.
 3. **Para lo demás, pregunta a Claude.** Y si hace falta, busca en internet.
 4. **Nunca actúa por su cuenta.** Propone la orden y **yo la confirmo con X**.
-5. **Te avisa de lo importante.** Una caída, un disco enfermo o demasiado calor, en voz alta. Son reglas fijas, sin IA.
+5. **Te lleva a cualquier pantalla.** «Llévame donde se cambian los nombres»: abre el teclado con ese equipo ya elegido. Funciona desde toda la app.
+6. **Sabe qué estás mirando.** Si preguntas «¿y esto por qué?», responde sobre esa pantalla.
+7. **Te avisa de lo importante.** Una caída, un disco enfermo o demasiado calor, en voz alta. Son reglas fijas, sin IA.
 
 > [!TIP]
-> «¿Cómo están los servidores?» · «¿Qué ha pasado mientras no estaba?» · «¿Cuál ha sido la temperatura máxima de hoy?» · «Enséñame la entrada» · «Buenos días»
+> «¿Cómo están los servidores?» · «¿Qué ha pasado mientras no estaba?» · «¿Cuál ha sido la temperatura máxima de hoy?» · «Enséñame la entrada» · «¿Qué es lo que más gasta y por qué?» · «Llévame a la seguridad de mi PC» · «Buenos días»
 
 Cómo funciona de principio a fin: **[docs/akantoria.md](docs/akantoria.md)**.
 
@@ -144,6 +174,8 @@ Cómo funciona de principio a fin: **[docs/akantoria.md](docs/akantoria.md)**.
 **Vigila**
 - Servidores Proxmox y máquinas virtuales: procesador, memoria, temperatura, consumo y red.
 - NAS: volumen, discos, temperatura y salud.
+- Ordenadores con Windows: procesador, gráfica, memoria, red, programas y seguridad.
+- Consumo de cada equipo, en vatios y en euros.
 - Servicios, discos, copias de seguridad y VPN.
 - Guarda un historial continuo, también con la consola apagada.
 - Si algo se cae, pantalla roja y sirena.
@@ -151,6 +183,7 @@ Cómo funciona de principio a fin: **[docs/akantoria.md](docs/akantoria.md)**.
 **Controla**
 - Enciende equipos por la red.
 - Arranca y apaga máquinas virtuales, y reinicia servicios.
+- Cambia el nombre de los ordenadores, las máquinas y los equipos de la red.
 - Cada orden va firmada, solo vale una vez y hay que mantener pulsada la X.
 
 **Enseña la casa**
@@ -202,6 +235,7 @@ flowchart LR
   PSP["PSP-3004<br>app nativa en C"] <-->|"WiFi WPA2"| S["Servidor de casa<br>Python"]
   S --> P["Proxmox y<br>máquinas virtuales"]
   S --> N["NAS"]
+  W["Mis PC<br>Akantor PC"] -->|"solo envía datos"| S
   S --> C["Cámaras RTSP"]
   S --> R["Servicios y red"]
   S <--> V["Voz de AkantorIA<br>en el propio servidor"]
@@ -216,7 +250,8 @@ El servidor de casa hace el trabajo pesado y le da a la consola los datos ya mas
 | Cámaras fluidas con tan poca red | Tres calidades: unas **8, 6 y 4 imágenes por segundo** |
 | Actualizar sin cable | La app se descarga la versión nueva, **comprueba que ha llegado entera** y se sustituye |
 | Órdenes seguras en una consola antigua | Firma **HMAC-SHA256** y un código distinto para cada orden |
-| Poca memoria | Toda la app ocupa **unos 800 KB** |
+| Poca memoria | Toda la app ocupa **unos 900 KB** |
+| Saber qué gasta cada equipo sin un medidor en cada enchufe | Se suman las medidas de los chips y se estima el resto, **marcado con ~** |
 
 La explicación completa está en **[docs/como-funciona.md](docs/como-funciona.md)**.
 
@@ -243,6 +278,9 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 | Actualización por WiFi | ✅ En uso |
 | Vigilancia de servidores, NAS y red | ✅ En uso |
 | AkantorIA, la asistente de voz | ✅ En uso |
+| Mis PC, con Akantor PC en Windows | ✅ En uso |
+| Nombres a tu gusto desde la consola | ✅ En uso |
+| Luz de todos los equipos y «llévame a…» | 🧪 Recién instalado, en pruebas |
 | Cámaras en directo | 🧪 Hechas, en pruebas |
 | Órdenes sobre servidores y servicios | 🧪 Hechas, en pruebas |
 | Mando de domótica (IoT) | 🧭 Planeado |
@@ -256,6 +294,7 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 
 - **La PSP solo habla con mi servidor**, y ese servicio solo acepta conexiones de la red de casa.
 - **La voz se procesa en mi servidor.** Si la pregunta necesita a Claude, viajan el texto y un resumen de los datos necesarios, nunca el audio.
+- **Akantor PC solo habla con mi servidor.** No acepta órdenes, y el detalle de un ordenador solo lo ve la consola emparejada.
 - **Las cámaras solo se ven desde la consola emparejada.** Sus contraseñas viajan cifradas y no vuelven a salir del servidor.
 - **Este repositorio no enseña mi casa.** Ni las capturas ni los textos llevan direcciones, claves o imágenes reales.
 
