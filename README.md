@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/WiFi-WPA2_(AES)-0b1b4d?style=for-the-badge" alt="WiFi WPA2 con AES">
 <img src="https://img.shields.io/badge/Estado-en_uso_en_mi_casa-ffc24b?style=for-the-badge" alt="En uso en mi casa">
 
-**[🎙️ AkantorIA](#️-akantoria-háblale-a-la-psp)** &nbsp;·&nbsp; **[🎮 Cómo se ve](#-cómo-se-ve)** &nbsp;·&nbsp; **[🔐 WiFi segura](#-sin-bajar-la-seguridad-de-la-wifi)** &nbsp;·&nbsp; **[🛠️ Por dentro](#️-por-dentro)** &nbsp;·&nbsp; **[📚 Documentación](#-documentación-completa)**
+**[🎙️ AkantorIA](#️-akantoria-háblale-a-la-psp)** &nbsp;·&nbsp; **[🎮 Cómo se ve](#-cómo-se-ve)** &nbsp;·&nbsp; **[🪟 Agentes de Windows](#-akantor-pc-el-agente-de-windows)** &nbsp;·&nbsp; **[🔐 WiFi segura](#-sin-bajar-la-seguridad-de-la-wifi)** &nbsp;·&nbsp; **[🛠️ Por dentro](#️-por-dentro)** &nbsp;·&nbsp; **[📚 Documentación](#-documentación-completa)**
 
 </div>
 
@@ -25,9 +25,9 @@
 
 <div align="center">
 
-| 🖥️ | 💻 | 💬 | ⚡ | 🎙️ | 📹 | 🏙️ | 🎛️ |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Homelab**<br><sub>servidores, discos y red en directo</sub> | **Mis PC**<br><sub>Windows por dentro, AMD64 y ARM64</sub> | **Discord**<br><sub>mi servidor entero, en directo</sub> | **Luz**<br><sub>qué gasta más y cuánto cuesta</sub> | **AkantorIA**<br><sub>le hablas y te contesta con voz</sub> | **Cámaras**<br><sub>las de casa, con imagen y sonido</sub> | **Ciudad 3D**<br><sub>tus máquinas son edificios</sub> | **Mando**<br><sub>enciende, apaga y reinicia</sub> |
+| 🖥️ | 💻 | 🖱️ | 💬 | ⚡ | 🎙️ | 📹 | 🏙️ | 🎛️ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Homelab**<br><sub>servidores, discos y red en directo</sub> | **Mis PC**<br><sub>Windows por dentro, AMD64 y ARM64</sub> | **Manejar un PC**<br><sub>su pantalla en la PSP y la palanca de ratón</sub> | **Discord**<br><sub>mi servidor entero, en directo</sub> | **Luz**<br><sub>qué gasta más y cuánto cuesta</sub> | **AkantorIA**<br><sub>le hablas y te contesta con voz</sub> | **Cámaras**<br><sub>las de casa, con imagen y sonido</sub> | **Ciudad 3D**<br><sub>tus máquinas son edificios</sub> | **Mando**<br><sub>enciende, apaga y reinicia</sub> |
 
 </div>
 
@@ -43,7 +43,8 @@ La saco del cajón, la enciendo y tengo la casa en la mano:
 - las cámaras, con imagen y sonido;
 - el NAS, los discos y las copias de seguridad;
 - quién está conectado a la red;
-- cómo van mis ordenadores, por dentro;
+- cómo van mis ordenadores, por dentro, y un panel para tenerlos a la vista mientras juego;
+- la pantalla de esos ordenadores, para manejarlos con la palanca y los botones;
 - todo mi servidor de Discord, actualizado en directo;
 - cuánta luz gasta cada equipo y cuál gasta más;
 - qué se está viendo en Plex;
@@ -58,6 +59,7 @@ La saco del cajón, la enciendo y tengo la casa en la mano:
 
 - [Qué es](#-qué-es)
 - [Cómo se ve](#-cómo-se-ve)
+- [Akantor PC: el agente de Windows](#-akantor-pc-el-agente-de-windows)
 - [AkantorIA: háblale a la PSP](#️-akantoria-háblale-a-la-psp)
 - [Qué hace](#-qué-hace)
 - [Sin bajar la seguridad de la WiFi](#-sin-bajar-la-seguridad-de-la-wifi)
@@ -94,8 +96,25 @@ Cada ordenador encendido es un chip en 3D con una columna viva por núcleo. Al e
 | **La gráfica,** con sus vatios y su memoria | **Qué programas trabajan más** |
 | <img src="assets/capturas/pc_grafica.png" width="400"> | <img src="assets/capturas/pc_programas.png" width="400"> |
 
-> [!NOTE]
-> En cada Windows corre **Akantor PC**, un programa propio que solo lee y manda datos: no recibe órdenes. Lo hay para **AMD64** y para **ARM64**. Al apagar el ordenador, desaparece de la PSP.
+### El Setup: la PSP al lado de la pantalla
+
+Mientras juego, la PSP se queda en la mesa enseñándome cómo van los ordenadores. Todos a la vez, uno en grande que va cambiando, o uno fijo.
+
+| Todos a la vez, hasta ocho | Uno en grande |
+|---|---|
+| <img src="assets/capturas/setup.png" width="400"> | <img src="assets/capturas/setup_grande.png" width="400"> |
+
+### Manejar un ordenador desde la PSP
+
+La pantalla del PC aparece en la consola. La palanca mueve el ratón, X pulsa, L y R hacen zoom y con triángulo **le dicto** y lo escribe.
+
+| El escritorio del PC, en la PSP | Con zoom, para leer bien |
+|---|---|
+| <img src="assets/capturas/mando_pc.png" width="400"> | <img src="assets/capturas/mando_zoom.png" width="400"> |
+| **Los botones,** al entrar | **Más teclas,** con Select |
+| <img src="assets/capturas/mando_botones.png" width="400"> | <img src="assets/capturas/mando_teclas.png" width="400"> |
+
+Funciona también con equipos sin monitor o bloqueados, a través del Escritorio remoto de Windows.
 
 ### Mi Discord, entero y en directo
 
@@ -158,6 +177,22 @@ Hay 28 secciones. Están todas, con su captura, en **[docs/funciones.md](docs/fu
 
 ---
 
+## 🪟 Akantor PC: el agente de Windows
+
+Todo lo de los ordenadores es posible porque en cada uno corre un agente hecho por mí. Es un solo archivo de **menos de 200 KB**, sin instalador, con versión nativa para **AMD64** y para **ARM64**.
+
+| | |
+|---|---|
+| 📊 **Mide** | Procesador núcleo a núcleo, gráfica, memoria, red, discos, programas, vatios y seguridad, cada 2 segundos |
+| 🔄 **Se actualiza solo** | Publico una versión y los PC encendidos la instalan en segundos. Si algo sale mal, **vuelve la anterior** |
+| 🖱️ **Se deja manejar** | Solo si yo lo activo en ese PC. Lo avisa en pantalla y se corta con una tecla |
+| 🔒 **No abre puertos** | Siempre llama él al servidor de casa, y comprueba que es el de verdad antes de mandar nada |
+| 👀 **No tiene secretos** | «Ver qué se envía» enseña cada dato. No manda lo que escribo, mis archivos ni los títulos de las ventanas |
+
+Cómo funciona, con todos sus límites: **[docs/akantor-pc.md](docs/akantor-pc.md)**.
+
+---
+
 ## 🎙️ AkantorIA: háblale a la PSP
 
 La PSP-3004 lleva micrófono, y casi nadie lo aprovechó. Aquí mantienes pulsado **triángulo**, hablas y sueltas. **AkantorIA** te contesta con voz, mueve la boca al hablar y, si hace falta, te propone una acción.
@@ -177,7 +212,7 @@ La PSP-3004 lleva micrófono, y casi nadie lo aprovechó. Aquí mantienes pulsad
 7. **Te avisa de lo importante.** Una caída, un disco enfermo o demasiado calor, en voz alta. Son reglas fijas, sin IA.
 
 > [!TIP]
-> «¿Cómo están los servidores?» · «¿Qué ha pasado mientras no estaba?» · «¿Cuál ha sido la temperatura máxima de hoy?» · «Enséñame la entrada» · «¿Qué es lo que más gasta y por qué?» · «Llévame a la seguridad de mi PC» · «Buenos días»
+> «¿Cómo están los servidores?» · «¿Qué ha pasado mientras no estaba?» · «¿Cuál ha sido la temperatura máxima de hoy?» · «Enséñame la entrada» · «¿Qué es lo que más gasta y por qué?» · «Llévame a la seguridad de mi PC» · «Llévame al setup» · «Maneja el portátil» · «Buenos días»
 
 Cómo funciona de principio a fin: **[docs/akantoria.md](docs/akantoria.md)**.
 
@@ -198,6 +233,7 @@ Cómo funciona de principio a fin: **[docs/akantoria.md](docs/akantoria.md)**.
 **Controla**
 - Enciende equipos por la red.
 - Arranca y apaga máquinas virtuales, y reinicia servicios.
+- Maneja los ordenadores con Windows: ratón, teclado, dictado y zoom.
 - Cambia el nombre de los ordenadores, las máquinas y los equipos de la red.
 - Cada orden va firmada, solo vale una vez y hay que mantener pulsada la X.
 
@@ -208,7 +244,7 @@ Cómo funciona de principio a fin: **[docs/akantoria.md](docs/akantoria.md)**.
 - Nota de seguridad de la red, con lo que conviene mejorar.
 
 **Acompaña**
-- Un Monitor para dejarla en la mesa, 14 temas y reloj.
+- Un Monitor para dejarla en la mesa, el Setup para tener los PC a la vista, 14 temas y reloj.
 - Informe de la mañana y avisos hablados.
 - Lo que se está viendo en Plex y los últimos estrenos, con su cartel.
 - El progreso del gimnasio.
@@ -250,7 +286,7 @@ flowchart LR
   PSP["PSP-3004<br>app nativa en C"] <-->|"WiFi WPA2"| S["Servidor de casa<br>Python"]
   S --> P["Proxmox y<br>máquinas virtuales"]
   S --> N["NAS"]
-  W["Mis PC<br>Akantor PC"] -->|"solo envía datos"| S
+  W["Mis PC<br>Akantor PC"] <-->|"datos y, con permiso,<br>pantalla y ratón"| S
   S --> C["Cámaras RTSP"]
   S --> R["Servicios y red"]
   D["Discord"] -->|"solo lectura"| S
@@ -266,7 +302,9 @@ El servidor de casa hace el trabajo pesado y le da a la consola los datos ya mas
 | Cámaras fluidas con tan poca red | Tres calidades: unas **8, 6 y 4 imágenes por segundo** |
 | Actualizar sin cable | La app se descarga la versión nueva, **comprueba que ha llegado entera** y se sustituye |
 | Órdenes seguras en una consola antigua | Firma **HMAC-SHA256** y un código distinto para cada orden |
-| Poca memoria | Toda la app ocupa **unos 900 KB** |
+| Ver el escritorio de un PC con tan poca red | Solo viaja **el trozo que cambia**, y la PSP pide cada imagen para no acumular retraso |
+| Poner al día los agentes de todos los PC | Se actualizan solos: comprueban **firma y huella**, y vuelven atrás si algo falla |
+| Poca memoria | Toda la app ocupa **alrededor de 1 MB** |
 | La PSP no entiende Discord ni sus emojis | El servidor escucha con mi bot y le manda cada mensaje ya preparado, con **una lámina de emojis en color** |
 | Saber qué gasta cada equipo sin un medidor en cada enchufe | Se suman las medidas de los chips y se estima el resto, **marcado con ~** |
 
@@ -296,6 +334,10 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 | Vigilancia de servidores, NAS y red | ✅ En uso |
 | AkantorIA, la asistente de voz | ✅ En uso |
 | Mis PC, con Akantor PC en Windows | ✅ En uso |
+| Agentes que se actualizan solos | ✅ En uso |
+| Setup: los PC a la vista mientras juego | ✅ En uso |
+| Manejar un PC desde la consola | ✅ En uso |
+| Dictar al PC desde la consola | 🧪 En pruebas |
 | Nombres a tu gusto desde la consola | ✅ En uso |
 | Luz de todos los equipos, con ranking y gráficas | ✅ En uso |
 | «Llévame a…»: AkantorIA abre cualquier pantalla | ✅ En uso |
@@ -305,7 +347,7 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 | Mando de domótica (IoT) | 🧭 Planeado |
 | Código fuente público | ❓ Sin decidir |
 
-**Leyenda:** ✅ hecho y en uso · 🧭 planeado · ❓ por decidir
+**Leyenda:** ✅ hecho y en uso · 🧪 en pruebas · 🧭 planeado · ❓ por decidir
 
 ---
 
@@ -313,7 +355,8 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 
 - **La PSP solo habla con mi servidor**, y ese servicio solo acepta conexiones de la red de casa.
 - **La voz se procesa en mi servidor.** Si la pregunta necesita a Claude, viajan el texto y un resumen de los datos necesarios, nunca el audio.
-- **Akantor PC solo habla con mi servidor.** No acepta órdenes, y el detalle de un ordenador solo lo ve la consola emparejada.
+- **Akantor PC solo habla con mi servidor.** El detalle de un ordenador solo se entrega a la consola emparejada, y manejarlo exige haberlo permitido antes en ese PC.
+- **Lo que dicto no se guarda.** Se pasa a texto en mi servidor, sin IA externa.
 - **Las cámaras solo se ven desde la consola emparejada.** Sus contraseñas viajan cifradas y no vuelven a salir del servidor.
 - **Discord solo se lee.** Los mensajes se entregan solo a la consola emparejada, y la clave del bot no sale del servidor.
 - **Este repositorio no enseña mi casa.** Ni las capturas ni los textos llevan direcciones, claves o imágenes reales.
@@ -340,6 +383,12 @@ No hay descarga. Está hecha a medida de mi casa: conoce mis máquinas y necesit
 <summary><b>¿Por qué una PSP y no una tablet?</b></summary>
 
 Porque una tablet la tiene cualquiera. Y porque una PSP tiene botones, cabe en el bolsillo y sigue siendo preciosa.
+</details>
+
+<details>
+<summary><b>¿Puede alguien manejar mis ordenadores con esto?</b></summary>
+
+Viene apagado. Hay que activarlo en cada PC, tener la consola emparejada y estar en la red de casa. Mientras se usa, el ordenador lo avisa en pantalla, y se corta con Ctrl + Alt + F12. [Aquí está explicado](docs/akantor-pc.md).
 </details>
 
 <details>
@@ -377,6 +426,7 @@ No lo sé todavía. Este repositorio es, de momento, **solo de presentación**.
 | Documento | Qué contiene |
 |---|---|
 | [docs/funciones.md](docs/funciones.md) | Todas las secciones, una a una, con su captura |
+| [docs/akantor-pc.md](docs/akantor-pc.md) | El agente de Windows, el Setup y el manejo a distancia |
 | [docs/akantoria.md](docs/akantoria.md) | La asistente de voz, de principio a fin |
 | [docs/como-funciona.md](docs/como-funciona.md) | Cómo se reparten el trabajo la PSP y el servidor |
 | [docs/wifi-wpa2.md](docs/wifi-wpa2.md) | Cómo conectar una PSP a una WiFi WPA2 |
