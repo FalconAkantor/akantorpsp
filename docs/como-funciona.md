@@ -10,7 +10,7 @@ La idea es repartir el trabajo: **el servidor piensa y la PSP disfruta**.
 |---|---|---|
 | Lenguaje | C, sin motor gráfico ajeno | Python |
 | Qué hace | Dibuja, suena, escucha y firma las órdenes | Consulta las máquinas, guarda el historial, traduce las cámaras y procesa la voz |
-| Tamaño | Unos 900 KB, con letras, iconos y pantallas | Un servicio ligero, siempre encendido |
+| Tamaño | Alrededor de 1 MB, con letras, iconos y pantallas | Un servicio ligero, siempre encendido |
 
 ## De dónde salen los datos
 
@@ -27,7 +27,26 @@ El historial se guarda **aunque la PSP esté apagada**: por minuto durante ocho 
 
 ## Los ordenadores
 
-Akantor PC arranca con Windows, se empareja con el servidor y manda sus datos cada pocos segundos. **Solo envía:** no abre puertos ni acepta órdenes. Cuando el equipo se apaga, deja de verse en la consola.
+Akantor PC arranca con Windows, se empareja con el servidor y manda sus datos cada dos segundos. No abre puertos: siempre es él quien llama. Cuando el equipo se apaga, deja de verse en la consola.
+
+Se actualiza solo, comprobando la firma y la huella de cada versión, y vuelve a la anterior si la nueva falla.
+
+## Manejar un PC
+
+Ni el ordenador ni la consola se conectan entre sí. Los dos llaman al servidor, y él pasa los mensajes de uno a otro.
+
+```mermaid
+flowchart LR
+  PSP["PSP"] <-->|"ratón, teclas y voz"| S["Servidor<br>de casa"]
+  S <-->|"pantalla, a trozos"| W["Akantor PC"]
+  S <-->|"equipos sin pantalla<br>o bloqueados"| R["Escritorio remoto<br>de Windows"]
+```
+
+- La pantalla viaja en trozos JPEG de 480×272 como mucho, y solo lo que ha cambiado.
+- La consola pide cada imagen cuando está lista, así que nunca se acumula retraso.
+- El servidor solo deja pasar los mensajes previstos: ratón, rueda, texto y una lista de teclas.
+
+Más, en [Akantor PC](akantor-pc.md).
 
 ## Discord
 
@@ -46,9 +65,11 @@ Cada diez segundos el servidor suma lo que gasta cada equipo y lo guarda por hor
 |---|---|
 | Ordenador | Vatios del procesador y la gráfica, más una estimación de placa y fuente |
 | Portátil sin enchufar | Lo que sale de la batería |
-| Chip que no dice sus vatios | Estimado por modelo y uso, marcado con ~ |
+| Chip que no dice sus vatios | Estimado por modelo y uso, marcado con ~ en Luz |
 | NAS | Estimado, marcado con ~ |
 | Máquina virtual | No suma: ya va en su servidor |
+
+Algunos chips ARM solo dicen lo que gasta la gráfica, no el procesador. Para no inventarme el resto, desenchufé un portátil, lo puse a trabajar y comparé el cálculo con lo que salía de verdad de su batería. Ahora suele fallar unos 2 W, medido hasta unos 35 W y siempre con batería.
 
 Para tener el dato exacto haría falta un enchufe medidor.
 

@@ -21,10 +21,24 @@ Una consola que puede apagar servidores tiene que tomárselo en serio, aunque se
 
 ## Los ordenadores
 
-- Akantor PC **solo manda datos** y va firmado con una clave propia de cada equipo.
-- No recibe órdenes: desde la consola no se puede tocar nada de esos ordenadores.
+- Lo que envía Akantor PC va firmado con una clave propia de cada equipo, y antes comprueba que el servidor es el de casa.
+- No abre puertos.
 - El detalle (programas, puertos y seguridad) solo se entrega a la consola emparejada.
 - Las direcciones a las que se conecta cada programa no se envían a la IA.
+
+## Manejar un ordenador
+
+- **Apagado de serie.** Hay que permitirlo en cada PC, desde el icono del programa.
+- **Siempre se nota.** El PC muestra un aviso mientras dura, y se corta pulsándolo o con Ctrl + Alt + F12.
+- **Cifrado.** La pantalla, el ratón y el texto van cifrados y con sello. Un mensaje alterado o repetido corta la conexión.
+- **Lista cerrada.** Ratón, rueda, texto y unas teclas concretas. No hay envío de archivos ni órdenes de consola.
+- **Escritorio remoto.** Para equipos sin pantalla o bloqueados. La contraseña la escribo una vez en el servidor y no pasa por la consola. Si Windows la rechaza, no se insiste.
+
+## Las actualizaciones de los agentes
+
+- Cada PC pide la versión con su propia clave y con un código de un solo uso.
+- Solo instala versiones más nuevas, y solo si coinciden el tamaño y la huella SHA-256.
+- Si la nueva falla, vuelve la anterior.
 
 ## Discord
 
@@ -43,7 +57,8 @@ Una consola que puede apagar servidores tiene que tomárselo en serio, aunque se
 
 - **Los datos de las pantallas, los mensajes de Discord y el vídeo no van cifrados** entre la PSP y el servidor. Los protege la propia WiFi, y por eso importa tanto usar [WPA2](wifi-wpa2.md).
 - Dentro de la red de casa, otro equipo podría leer los datos generales. **Las órdenes, las cámaras y Discord, no:** exigen la consola emparejada.
-- Solo puede haber una consola emparejada a la vez.
+- Quien maneja el ratón y el teclado de un PC puede abrir lo que quiera en él. Por eso hay que permitirlo antes.
+- Los PC confían en las versiones que publica mi servidor, así que proteger ese servidor es lo más importante.
 - Es un proyecto personal. No ha pasado ninguna auditoría externa.
 
 ## Este repositorio

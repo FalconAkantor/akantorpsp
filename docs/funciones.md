@@ -42,8 +42,13 @@ Los ordenadores con Windows y Akantor PC aparecen al encenderse y desaparecen al
 | <img src="../assets/capturas/pc_grafica.png" width="400"> | **Gráfica.** Uso, memoria de vídeo, grados, vatios y ventilador. |
 | <img src="../assets/capturas/pc_programas.png" width="400"> | **Programas.** Los que más procesador o más memoria usan. |
 | <img src="../assets/capturas/pc_seguridad.png" width="400"> | **Seguridad.** Una nota del 0 al 100 con lo que falta por mejorar. |
+| <img src="../assets/capturas/setup.png" width="400"> | **Setup.** Todos los PC a la vez, para dejar la consola junto a la pantalla. Se entra con la flecha de abajo. |
+| <img src="../assets/capturas/setup_grande.png" width="400"> | **Setup, uno en grande.** Cambia solo cada diez segundos. Con X se queda fijo el que quieras. |
+| <img src="../assets/capturas/mando_pc.png" width="400"> | **Manejar el PC.** Su pantalla en la consola, con la palanca como ratón. Hay que permitirlo antes en ese ordenador. |
+| <img src="../assets/capturas/mando_dicta.png" width="400"> | **Dictar.** Manteniendo triángulo, lo que digo se escribe donde esté el cursor. |
+| <img src="../assets/capturas/mando_teclas.png" width="400"> | **Más teclas.** Copiar, pegar, cambiar de ventana, el volumen y las que una PSP no tiene. |
 
-Hay más páginas: memoria, red, discos y ficha del equipo.
+Hay más páginas: memoria, red, discos y ficha del equipo. El programa que lo hace posible tiene [su propia página](akantor-pc.md).
 
 ## Discord
 

@@ -12,6 +12,9 @@ Sin fechas: esto lo hago por gusto.
 - ✅ AkantorIA, con micrófono y voz.
 - ✅ Historial continuo de servidores y NAS.
 - ✅ Mis PC: ordenadores con Windows, en AMD64 y ARM64.
+- ✅ Setup: los PC a la vista mientras juego.
+- ✅ Manejar un PC desde la consola, con ratón, teclado y zoom.
+- ✅ Agentes de Windows que se actualizan solos.
 - ✅ Cambiar los nombres desde la consola.
 - ✅ Consumo de luz de todos los equipos, con ranking y gráficas.
 - ✅ «Llévame a…»: AkantorIA abre cualquier pantalla.
@@ -19,6 +22,10 @@ Sin fechas: esto lo hago por gusto.
 - ✅ Cámaras en directo con sonido.
 - ✅ Órdenes sobre servidores, máquinas virtuales y servicios.
 - ✅ Conexión por WPA2, sin bajar la seguridad de la casa.
+
+## En pruebas
+
+- 🧪 Dictar al PC desde la consola.
 
 ## Lo próximo: domótica
 

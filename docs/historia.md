@@ -30,6 +30,20 @@ Ahora entiende «la última de», los años y hasta los nombres mal oídos: si e
 
 En la consola, todo sonaba demasiado bajo. La música se subió unas cuatro veces y la voz casi al doble, con un limitador para que esos altavoces tan pequeños no chasquen.
 
+## El dictado que escribía lo anterior
+
+**Lo que pasaba:** le dictaba una frase al ordenador y escribía otra que había dicho antes. Parecía que una IA se lo estaba inventando, pero ahí no hay ninguna.
+
+**La causa:** la consola avisa de que un trozo de sonido está listo **antes de terminar de llenarlo**. La app enviaba lo que quedaba en la memoria: la grabación anterior.
+
+**La solución:** dar por bueno solo el trozo que ya ha terminado y borrar la memoria antes de cada grabación.
+
+## Los vatios que no cuadraban
+
+En unos portátiles con chip ARM, el consumo no tenía sentido. El chip solo contaba lo de la gráfica, y mi cálculo para el procesador se pasaba muchísimo: más de 80 W, cuando el equipo entero gastaba unos 35.
+
+Lo arregló la batería. Desenchufé el portátil, lo hice trabajar y ajusté el cálculo con lo que salía de ella de verdad.
+
 ## Lo que me llevo
 
 - **Que funcione en el emulador no significa que funcione.**
