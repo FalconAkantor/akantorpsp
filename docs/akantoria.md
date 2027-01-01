@@ -50,6 +50,8 @@ sequenceDiagram
 | Ir a un sitio | «Llévame donde se cambian los nombres» |
 | Poner el Setup | «Llévame al setup» |
 | Manejar un PC | «Maneja el portátil» |
+| Girar la pantalla | «Rota la pantalla» o «Endereza la pantalla» |
+| Dejarla en la mesa | «Modo dock» |
 | Ir a un canal de Discord | «Llévame a las alertas del Proxmox» |
 | Lo que tienes delante | «¿Y esto por qué está así?» |
 | Órdenes | «Reinicia la web» |

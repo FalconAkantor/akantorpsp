@@ -44,6 +44,14 @@ En unos portátiles con chip ARM, el consumo no tenía sentido. El chip solo con
 
 Lo arregló la batería. Desenchufé el portátil, lo hice trabajar y ajusté el cálculo con lo que salía de ella de verdad.
 
+## Girar una pantalla sin giroscopio
+
+Abrí la tapa de los juegos, le di la vuelta a la consola y vi que se sostenía sola, como si llevara un soporte. Solo faltaba que la imagen no saliera del revés.
+
+**El problema:** la PSP no sabe cómo está colocada.
+
+**La solución:** decírselo. La app dibuja todo en un lienzo aparte y lo estampa dado la vuelta. Así no hubo que rehacer las 28 secciones una a una.
+
 ## Lo que me llevo
 
 - **Que funcione en el emulador no significa que funcione.**

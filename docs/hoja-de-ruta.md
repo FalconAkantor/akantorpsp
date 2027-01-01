@@ -13,6 +13,7 @@ Sin fechas: esto lo hago por gusto.
 - ✅ Historial continuo de servidores y NAS.
 - ✅ Mis PC: ordenadores con Windows, en AMD64 y ARM64.
 - ✅ Setup: los PC a la vista mientras juego.
+- ✅ Modo dock: girar la pantalla y apoyar la PSP en su tapa.
 - ✅ Manejar un PC desde la consola, con ratón, teclado y zoom.
 - ✅ Agentes de Windows que se actualizan solos.
 - ✅ Cambiar los nombres desde la consola.

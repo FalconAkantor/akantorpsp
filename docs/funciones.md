@@ -110,7 +110,7 @@ Lo que marcan los chips es medido. La placa, la fuente y lo que lleva **~** son 
 
 | | |
 |---|---|
-| <img src="../assets/capturas/ajustes.png" width="400"> | **Ajustes.** Tema, salvapantallas, música, sirena y avisos hablados. El salvapantallas es el Monitor: se pone solo al cabo de 1, 5 o 15 minutos, o nunca. |
+| <img src="../assets/capturas/ajustes.png" width="400"> | **Ajustes.** Tema, salvapantallas, música, sirena, avisos hablados y girar la pantalla. El salvapantallas es el Monitor: se pone solo al cabo de 1, 5 o 15 minutos, o nunca. |
 | <img src="../assets/capturas/monitor_hoyo.png" width="400"> | **Los temas llegan a toda la app.** Aquí, el Monitor con el Agujero negro. |
 
 Hay siete temas básicos (Océano, Violeta, Esmeralda, Cobre, Noche, Grafito y Negro puro) y siete futuristas, con el fondo en movimiento:
@@ -129,6 +129,7 @@ El verde, el ámbar y el rojo de los avisos son iguales en todos: una alerta se 
 - **Portfolio:** las visitas a mi web, dentro de Gimnasio.
 - **Descargas:** cómo va la cola.
 - **Reloj de mesa,** pulsando Select en el Monitor.
+- **Girar la pantalla,** manteniendo Select, por voz o en Ajustes. Sirve para apoyar la PSP boca abajo en la tapa de los juegos.
 
 ## Cuando algo se cae
 
