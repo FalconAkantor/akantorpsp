@@ -17,7 +17,11 @@
 
 <div align="center">
 
-<a href="assets/akantorpsp.mp4"><img src="assets/video.jpg" alt="Ver el vídeo: AkantorIA enseña la app en una PSP de verdad" width="860"></a>
+
+
+
+https://github.com/user-attachments/assets/f7010638-a1c3-4889-be04-87d3662fdb93
+
 
 <sub>▶️ <b><a href="assets/akantorpsp.mp4">Ver el vídeo</a></b> (2 min 29 s, con sonido). Grabado en la PSP de verdad: la propia consola enseña la casa y lo cuenta con su voz.</sub>
 
