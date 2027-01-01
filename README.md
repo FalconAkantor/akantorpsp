@@ -17,6 +17,14 @@
 
 <div align="center">
 
+<a href="assets/akantorpsp.mp4"><img src="assets/video.jpg" alt="Ver el vídeo: AkantorIA enseña la app en una PSP de verdad" width="860"></a>
+
+<sub>▶️ <b><a href="assets/akantorpsp.mp4">Ver el vídeo</a></b> (2 min 29 s, con sonido). Grabado en la PSP de verdad: la propia consola enseña la casa y lo cuenta con su voz.</sub>
+
+</div>
+
+<div align="center">
+
 <img src="assets/capturas/ciudad.png" alt="La ciudad 3D de AkantorPSP: cada servidor y cada máquina virtual es un edificio" width="860">
 
 <sub>La ciudad: cada edificio es una máquina de casa, dibujada en 3D por la propia PSP.</sub>
