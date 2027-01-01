@@ -104,6 +104,16 @@ Mientras juego, la PSP se queda en la mesa enseñándome cómo van los ordenador
 |---|---|
 | <img src="assets/capturas/setup.png" width="400"> | <img src="assets/capturas/setup_grande.png" width="400"> |
 
+### Modo dock: la PSP, boca abajo en la mesa
+
+La tapa de los juegos abierta hace de pie. Le digo «modo dock», la pantalla se gira, le doy la vuelta a la consola y se queda apoyada como un monitor en miniatura.
+
+| Girando la pantalla | Ya girada, antes de darle la vuelta a la PSP |
+|---|---|
+| <img src="assets/capturas/giro.png" width="400"> | <img src="assets/capturas/dock.png" width="400"> |
+
+La PSP no tiene giroscopio, así que no sabe cómo está puesta: se lo digo por voz, manteniendo Select o desde Ajustes. Las flechas y la palanca se dan la vuelta con la imagen, y la app se acuerda la próxima vez.
+
 ### Manejar un ordenador desde la PSP
 
 La pantalla del PC aparece en la consola. La palanca mueve el ratón, X pulsa, L y R hacen zoom y con triángulo **le dicto** y lo escribe.
@@ -244,7 +254,7 @@ Cómo funciona de principio a fin: **[docs/akantoria.md](docs/akantoria.md)**.
 - Nota de seguridad de la red, con lo que conviene mejorar.
 
 **Acompaña**
-- Un Monitor para dejarla en la mesa, el Setup para tener los PC a la vista, 14 temas y reloj.
+- Un Monitor para dejarla en la mesa, el Setup para tener los PC a la vista, el modo dock, 14 temas y reloj.
 - Informe de la mañana y avisos hablados.
 - Lo que se está viendo en Plex y los últimos estrenos, con su cartel.
 - El progreso del gimnasio.
@@ -336,6 +346,7 @@ Esta y otras batallas, en **[docs/historia.md](docs/historia.md)**.
 | Mis PC, con Akantor PC en Windows | ✅ En uso |
 | Agentes que se actualizan solos | ✅ En uso |
 | Setup: los PC a la vista mientras juego | ✅ En uso |
+| Modo dock: la pantalla girada, con la PSP apoyada en su tapa | ✅ En uso |
 | Manejar un PC desde la consola | ✅ En uso |
 | Dictar al PC desde la consola | 🧪 En pruebas |
 | Nombres a tu gusto desde la consola | ✅ En uso |
